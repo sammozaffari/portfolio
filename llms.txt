@@ -1,10 +1,10 @@
 # Sam Mozaffari
 
-> Sam Mozaffari is an Experience and Product Designer at KFC South Pacific in Sydney, leading EX and CX strategy, operational workflow design and applied AI across 900 restaurants and more than 50,000 team members. His work spans an Australia-wide AI hiring rollout (reducing interview-to-hire time by more than 50%), 18 shipped workforce platform releases, live voice-AI drive-thru human takeover pilots, commercial scoping and live trials for dynamic labour modelling, and a source-audited internal AI research tool with 232 verified records.
+> Sam Mozaffari is an Experience and Product Designer at KFC South Pacific in Sydney, leading EX and CX strategy, operational workflow design and applied AI across 800+ restaurants and more than 50,000 team members. His work spans an Australia-wide AI hiring rollout (reducing interview-to-hire time by more than 50%), 18 shipped workforce platform releases, live voice-AI drive-thru human takeover pilots, commercial scoping and live trials for dynamic labour modelling, and a source-audited internal AI research tool with 232 verified records.
 
 ## Who
 
-- At KFC South Pacific since July 2024, in a network of 900 restaurants and more than 50,000 team members. The safety, workforce and hiring studies he led or co-led ran to more than 150 interviews, and he has visited 60 restaurants across the work.
+- At KFC South Pacific since July 2024, in a network of 800+ restaurants and more than 50,000 team members. The safety, workforce and hiring studies he led or co-led ran to more than 150 interviews, and he has visited 60 restaurants across the work.
 - Connects frontline discovery and Qualtrics data analysis with commercial supplier evaluations, multi-site trials, service blueprinting and cross-functional prioritisation across operations, IT, HR, payroll and franchisee leaders.
 - Builds working AI agents, internal workflow automation tools and interactive prototypes: an internal source-audited insight synthesis engine, an open multi-agent workflow toolkit with citation verification and approval gates (`asd-mcp`), and a high-trust web product (`Somnary`) designed to surface uncertainty honestly rather than false-confidence answers.
 - Earlier: Product Designer in electrical hardware and digital platforms at ZETR (2021 to 2024); UX Designer (part-time) on NSW Government financial-assistance workflows at Service NSW (2020 to 2023); Product Designer in commercial retail environments at Black Lab Design (2019 to 2021).

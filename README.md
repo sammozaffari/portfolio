@@ -2,7 +2,7 @@
 
 Live site: [sammozaffari.github.io/portfolio/](https://sammozaffari.github.io/portfolio/)
 
-Static portfolio and design-system architecture documenting frontline operational work across 900+ restaurants and 50,000+ team members at KFC South Pacific, alongside source-audited AI tooling.
+Static portfolio and design-system architecture documenting frontline operational work across 800+ restaurants and 50,000+ team members at KFC South Pacific, alongside source-audited AI tooling.
 
 ## Engineering & Quality Gates
 
