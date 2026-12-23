@@ -6,7 +6,7 @@
 
 - At KFC South Pacific since July 2024, in a network of 800+ restaurants and more than 50,000 team members. The safety, workforce and hiring studies he led or co-led ran to more than 150 interviews, and he has visited 60 restaurants across the work.
 - Connects frontline discovery and Qualtrics data analysis with commercial supplier evaluations, multi-site trials, service blueprinting and cross-functional prioritisation across operations, IT, HR, payroll and franchisee leaders.
-- Builds working AI agents, internal workflow automation tools and interactive prototypes: an internal source-audited insight synthesis engine, an open multi-agent workflow toolkit with citation verification and approval gates (`asd-mcp`), and a high-trust web product (`Somnary`) designed to surface uncertainty honestly rather than false-confidence answers.
+- Builds working AI agents, internal workflow automation tools and interactive prototypes: an internal source-audited insight synthesis engine, an open multi-agent workflow toolkit with citation verification and approval gates (`asd-mcp` and `asd-plugin`), and a W3C tokenised design system with automated WCAG and consistency gates.
 - Earlier: Product Designer in electrical hardware and digital platforms at ZETR (2021 to 2024); UX Designer (part-time) on NSW Government financial-assistance workflows at Service NSW (2020 to 2023); Product Designer in commercial retail environments at Black Lab Design (2019 to 2021).
 
 ## Work (employment at KFC South Pacific; vendors, sites and people not named)
@@ -22,7 +22,7 @@
 - [CV](https://sammozaffari.github.io/portfolio/cv.html) (plus downloadable PDF at https://sammozaffari.github.io/portfolio/assets/Sam-Mozaffari-CV.pdf)
 - [Work](https://sammozaffari.github.io/portfolio/articles.html)
 - [About](https://sammozaffari.github.io/portfolio/about.html): background, how he works, and his career history since 2019.
-- [Library](https://sammozaffari.github.io/portfolio/library.html): open TypeScript MCP tooling (`asd-mcp`), `Somnary`, and companion book on agentic service design. Personal projects separate from employment work.
+- [Library](https://sammozaffari.github.io/portfolio/library.html): open TypeScript MCP tooling (`asd-mcp`), Claude Code plugin (`asd-plugin`), and companion book on agentic service design. Personal projects separate from employment work.
 
 ## Contact
 
